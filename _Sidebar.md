@@ -2,6 +2,10 @@
 
 * [Acta 1 - Introducción · 02_02_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-1:-Presentaci%C3%B3n)
 * [Acta 2 - Documentación · 09_02_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-2:-Documentaci%C3%B3n)
+
+
+## Reuniones extraordinarias
+
 * [Acta 3 - Inicio de la Documentación · 09_02_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-3:-Inicio-de-la-documentaci%C3%B3n)
 
 ## Decisiones Arquitectónicas (ADR)

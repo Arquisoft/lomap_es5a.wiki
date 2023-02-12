@@ -34,7 +34,7 @@
 
 - Lado servidor (Back-End)
 
- La tecnología seleccionado en este caso es el framework NodeJS. Para su elección, hemos tenido en cuenta también el framework basado en Java 'SpringBoot', ya que lo estamos utilizando en otra asignatura y tenemos conocimientos básicos sobre éste.
+  La tecnología seleccionado en este caso es el framework NodeJS. Para su elección, hemos tenido en cuenta también el framework basado en Java 'SpringBoot', ya que lo estamos utilizando en otra asignatura y tenemos conocimientos básicos sobre éste.
 
  Ventajas:
 
@@ -43,7 +43,7 @@
  - Gran comunidad y bastante documentación al alcance.
  - Se integra con SOLID. Ya existen librerías para ello. Comprobando la posible integración de SpringBoot (Java) u otros frameworks, hemos encontrado el [este hilo](https://forum.solidproject.org/t/solid-app-development-in-java-jvm-or-other-ecosystems/221) donde se discute a través de la posible solución. Indagando un poco en la posible solución, creemos que no es trivial, en base al tiempo que tenemos para llevar a cabo el desarrollo de este producto.
 
- Desventajas:
+  Desventajas:
 
  - Es monohilo.
  - Para asegurar los tipos se recomienda el uso de TypeScript (Basado en JavaScript), lo que puede retrasar en nuestro caso el desarrollo.

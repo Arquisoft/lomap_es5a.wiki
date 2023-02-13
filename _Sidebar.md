@@ -7,7 +7,7 @@
 ### Reuniones extraordinarias
 
 * [Acta 3 - Inicio de la Documentación · 09_02_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-3:-Inicio-de-la-documentaci%C3%B3n)
-* [Acta 4 - Discusión de tecnologías](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-4:-Discusi%C3%B3n-de-tecnolog%C3%ADas-a-utilizar)
+* [Acta 4 - Discusión de tecnologías · 12_02_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-4:-Discusi%C3%B3n-de-tecnolog%C3%ADas-a-utilizar)
 
 
 ## Decisiones Arquitectónicas (ADR)

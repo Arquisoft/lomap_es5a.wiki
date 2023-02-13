@@ -49,7 +49,7 @@
  - Para asegurar los tipos se recomienda el uso de TypeScript (Basado en JavaScript), lo que puede retrasar en nuestro caso el desarrollo.
  - La integración de asincronía en la API puede hacer el código inmantenible, dificultando así su complejidad.
 
-
+ Base de datos. ```PENDIENTE```
 
 ## Reparto (temporal) de 'roles' en el equipo
 

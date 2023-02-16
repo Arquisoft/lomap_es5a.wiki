@@ -11,3 +11,5 @@
 
 
 ## Decisiones Arquitectónicas (ADR)
+
+* [ADR - ReactJS](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-React-JS)

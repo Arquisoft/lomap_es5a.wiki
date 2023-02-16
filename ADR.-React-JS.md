@@ -1,6 +1,8 @@
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-# React JS
-
+## Título
+Tecnología a utilizar en el lado cliente (Front-End).
+<br />
+[https://reactjs.org/docs/getting-started.html](https://reactjs.org/docs/getting-started.html)
 
 ## Estado
 ```Aceptado```
@@ -11,7 +13,7 @@ La aplicación necesita una interfaz de usuario (Aplicación web). Para ello, se
 
 ## Decisión
 
-React JS es uno de los frameworks de cliente, basados en JavaScript, con más trayectoria. Creado y mantenido por Meta, tiene una gran comunidad detrás y aplicaciones como Instagram, Facebook, PayPal y muchas compañías reconocidas.
+React JS es uno de los **frameworks** de cliente, basados en JavaScript, con más trayectoria. Creado y mantenido por Meta, tiene una gran comunidad detrás y aplicaciones como Instagram, Facebook, PayPal y muchas compañías reconocidas.
 
   Ventajas:
   - Actualización de componentes y vistas en tiempo real + hot reload (Actualización de componentes concretos sin refrescar la página).

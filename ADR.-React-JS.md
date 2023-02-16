@@ -6,7 +6,7 @@
 ```Aceptado```
 
 ## Contexto
-La aplicación necesita una interfaz de usuario (Aplicación web) 
+La aplicación necesita una interfaz de usuario (Aplicación web). Para ello, se ha decidido desde un primer momento para el cliente el uso de tecnologías basadas en JavaScript. Actualmente hay muchas y muy buenas alternativas en el mercado (Véase ReactJS, VueJS, AngularJS). 
 
 
 ## Decisión

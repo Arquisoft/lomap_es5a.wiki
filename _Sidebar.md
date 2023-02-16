@@ -16,3 +16,4 @@
 * [ADR 02 - NodeJS](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-NodeJS-%5BBack-End%5D)
 * [ADR 03 - Arquitectura Cliente ](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Estructura-Cliente-%5BFront-End%5D)
 * [ADR 04 - Arquitectura Servidor](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Estructura-Servidor-%5BBack-End%5D)
+* [ADR 05 - Integración Mapas](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Librer%C3%ADa-de-Mapas-%5BFront-End%5D)

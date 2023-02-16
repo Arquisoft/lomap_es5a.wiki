@@ -13,3 +13,4 @@
 ## Decisiones Arquitectónicas (ADR)
 
 * [ADR - ReactJS](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-React-JS)
+* [ADR - NodeJS](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-NodeJS-%5BBack-End%5D)

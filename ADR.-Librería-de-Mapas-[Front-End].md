@@ -37,6 +37,8 @@ En este punto, partimos del establecimiento de ReactJS como framework de cliente
  - Es posible crear marcadores personalizados anidando componentes propios, para aumentar la complejidad del mapa. 
  - API mantenida con frecuencia.
 
+ - Crear el mapa y componentes desde cero. Es decir, utilizando componentes de React y mediante hooks y funciones de los componentes comunicarse con la api de Leaflet u OpenStreetMaps.
+
 ## Consecuencias
 Analizando los aspectos mencionados en el apartado anterior, se considera que la mejor opción es utilizar la librería React Leaflet (Integración basada en Leaflef) para evitar posible agotamiento en cuanto a cuota de peticiones por un lado, y por otro, es una librería Open Source. El uso de MapBox implica que si a futuro la librería elimina la capa gratuita, haciéndola de pago, el proyecto se vería bastante afectado, independientemente del diseño software propuesto, ya que es necesario emplear componentes propios de cada librería. Por último, investigando acerca de las opciones que ofrece React Leaflet frente a MapBox "calidad-coste", la primera aporta un mayor valor al proyecto.
 

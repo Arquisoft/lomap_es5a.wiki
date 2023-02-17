@@ -8,9 +8,10 @@ Arquitectura a implementar en el lado del cliente.
 
 - Estructura de directorios  
 - Comunicación con lado del cliente.
-- logging
+- Logging
 
 ## Decisión
+
 - Estructura de directorios
    * src
       * controller
@@ -30,7 +31,7 @@ Arquitectura a implementar en el lado del cliente.
 
 - Comunicación con lado del cliente.
 
-   Dentro de la carpeta /src/api contendrán los servicios que se comunicarán con la apirest del servidor.
+   Ofrecer una apirest que sirva cono endpoint unico de cara al lado cliente.
 
 - logging.
 

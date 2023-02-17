@@ -18,3 +18,4 @@
 * [ADR 04 - Arquitectura Servidor](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Estructura-Servidor-%5BBack-End%5D)
 * [ADR 05 - Integración Mapas](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Librer%C3%ADa-de-Mapas-%5BFront-End%5D)
 * [ADR 06 - Despliegue proyecto](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Despliegue-Aplicaci%C3%B3n-%5BCI-CD%5D)
+* [ADR 07 - Styled Components](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Styled-Components)

@@ -6,11 +6,12 @@ Arquitectura a implementar en el lado del cliente.
 
 ## Contexto
 
-- Estructura directorios.
-- API Rest
-- Base de datos
-- logs
+- Estructura de directorios
+- Selección proveedor/es SOLID.
+- Integración SOLID con el lado cliente.
+- Comunicación con lado del servidor.
 - testing
+- logging
 
 ## Decisión
 

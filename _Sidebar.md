@@ -8,6 +8,7 @@
 
 * [Acta 03 - Inicio de la Documentación · 09_02_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-3:-Inicio-de-la-documentaci%C3%B3n)
 * [Acta 04 - Discusión de tecnologías · 12_02_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-4:-Discusi%C3%B3n-de-las-tecnolog%C3%ADas-a-utilizar)
+* [Acta 06 - Decisiones de arquitectura (Cliente, servidor y despliegue) · 18_02_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-6:-Decisiones-de-arquitectura-(cliente,-servidor,-integraci%C3%B3n-de-mapas-y-despliegue))
 
 
 ## Decisiones Arquitectónicas (ADR)

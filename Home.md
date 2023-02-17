@@ -1,6 +1,5 @@
 
-![lomap_es5a_banner](https://user-images.githubusercontent.com/56480356/219705682-8964c9a7-92a9-4d6f-b772-261c6a68c2f3.png)
-
+![banner_repo_v1 0 0](https://user-images.githubusercontent.com/56480356/219746329-a0ca5aad-5d4b-4fa3-a756-02eee595153d.png)
 
 Bienvenido/a al repositorio de lomap_es5a. Esta Wiki contiene todas las actas de las reuniones realizadas y el registro de las decisiones arquitectónicas tomadas (ADR).
 

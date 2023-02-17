@@ -2,7 +2,7 @@
 Selección de una librería para integrar mapas en la aplicación.
 
 ## Estado
-```Propuesto```
+```Aceptado```
 
 ## Contexto
 La aplicación gira alrededor de los mapas. Los usuarios pueden ver los "geo points" compartidos por sus amigos y aquellas personas que así lo deseen. Es decir, se permitirá ocultación de "geopoints" que denominaremos privados. Sin embargo, hay que contemplar, de cara a futuras ampliaciones, que establecimientos como bares, tiendas o comercios en general, puedan publicar en el mapa su negocio con la información correspondiente. Por ello, es necesario recurrir a una api de mapas de terceros, preferiblemente Open Source, ya que no hay presupuesto establecido en la adjudicación del proyecto.

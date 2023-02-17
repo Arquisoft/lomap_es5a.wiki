@@ -45,8 +45,5 @@ Arquitectura a implementar en el lado del cliente.
 
 - logging.
 
-   Integración de graffana
 
 ## Consecuencias
-
-La integración de graffana podría causar algun incoveniente debido a que no tenemos experiencia.

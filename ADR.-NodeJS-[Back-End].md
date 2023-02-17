@@ -10,6 +10,13 @@ Tecnología a utilizar en el lado del servidor (Back-End).
 ## Contexto
 El lado del cliente necesita conectar con el lado del servidor. La aplicación necesitará realizar actualizaciones parciales de los componentes de forma rápida y segura.
 
+- Estructura directorios.
+- API Rest
+- Base de datos
+- logs
+- testing
+
+
 ## Decisión
 
 A continuación, presentaremos las ventajas y desventajas involucradas en la decisión tomada.

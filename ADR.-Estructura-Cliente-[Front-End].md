@@ -32,8 +32,8 @@ Arquitectura a implementar en el lado del cliente.
 
 - Selección proveedor/es SOLID.
    El proovedor que hemos decidido utilizar es INRUPT.
-- Integración de SOLID con el lado cliente.
 
+- Integración de SOLID con el lado cliente.
    Agrupar todas las funciones relativas a autenticación y gestión de usuarios dentro de una clase en el lado cliente.
 
 - Comunicación con lado del servidor.

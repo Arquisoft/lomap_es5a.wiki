@@ -31,4 +31,4 @@
 
 - Discusión acerca de la base de datos
 - Desacoplamiento de los desarrolladores
-- En un principio, nos separaremos en dos desarrolladores de Front (Francisco y Óscar) y tres de Back (Miguel, Ricardo y Marcos), aunque está pendiente de confirmación
+- En un principio, nos separaremos en dos desarrolladores de Front (Francisco y Ricardo) y tres de Back (Miguel, Óscar y Marcos), aunque está pendiente de confirmación

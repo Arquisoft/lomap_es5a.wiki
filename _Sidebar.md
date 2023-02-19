@@ -23,4 +23,4 @@
 * [ADR 08 - Base de Datos](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.--Base-de-datos)
 * [ADR 09 - IDE](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.---IDE)
 * [ADR 10 - Tests Back-End](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Tests-Back-End)
-* [ADR 10 - Tests Front-End](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Test-Front-End)
+* [ADR 11 - Tests Front-End](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Test-Front-End)

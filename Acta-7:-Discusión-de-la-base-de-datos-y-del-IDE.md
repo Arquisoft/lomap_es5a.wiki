@@ -13,7 +13,14 @@
 
 ## Reparto de trabajo para la siguiente sesión (issues)
 
+- Terminar por separado los apartados de la documentación
+- Estudiar las tecnologías propuestas en los ADR, y practicar con los proyectos de prueba
+
 ## Revisión de trabajos anteriores
 
-## Decisiones tomadas
+Revisión de las siguientes issues:
+- Discusión de la base de datos [#17](https://github.com/Arquisoft/lomap_es5a/issues/17#issue-1590068262)
+- Decisión relativa a los test del Back-End y Front-End [#20](https://github.com/Arquisoft/lomap_es5a/issues/20#issue-1590884857)
 
+## Decisiones tomadas
+- En cuanto al IDE, vamos a utilizar Visual Studio Code por los siguientes [motivos](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.---IDE)

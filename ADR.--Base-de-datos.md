@@ -11,4 +11,10 @@ Tenemos que eleigr un Sistema de gestion de base de datos, donde guardemos todo 
 
 ## Decisión
 
+Utilizaremos un servicio de Firebase Cloud Storage para el contenido multimedia.
+
+Documentación Firebase: https://firebase.google.com/docs/storage/web/start?hl=es-419.
+
+Utilizaremos
+ 
 ## Consecuencias

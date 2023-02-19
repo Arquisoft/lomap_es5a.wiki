@@ -7,7 +7,7 @@ Librería para la realización de pruebas en el lado del cliente.
 ## Contexto
 Realización y ejecución de pruebas en la librería [Jest](https://jestjs.io/).
 
-Para las pruebas e2e esta libreria [Puppeteer] (https://pptr.dev/).
+Para las pruebas e2e esta libreria [Puppeteer](https://pptr.dev/).
 
 ## Decisión
 

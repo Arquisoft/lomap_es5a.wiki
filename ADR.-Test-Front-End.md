@@ -7,6 +7,8 @@ Librería para la realización de pruebas en el lado del cliente.
 ## Contexto
 Realización y ejecución de pruebas en la librería [Jest](https://jestjs.io/).
 
+Para las pruebas e2e esta libreria [Puppeteer] (https://pptr.dev/).
+
 ## Decisión
 
 Ventajas de utilizar Jest:
@@ -16,4 +18,4 @@ Ventajas de utilizar Jest:
 - Paralelización de tests.
 
 ## Consecuencias
-Ninguno de los miembros del equipo tiene conocimiento acerca de la librería de Jest y sea necesario reemplazarlo.
+Ninguno de los miembros del equipo tiene conocimiento acerca de la librería de Jest ni con puppeter y sea necesario reemplazarlo.

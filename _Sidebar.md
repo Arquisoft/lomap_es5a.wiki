@@ -22,4 +22,4 @@
 * [ADR 07 - Styled Components](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Styled-Components)
 * [ADR 08 - Base de Datos](https://github.com/Arquisoft/lomap_es5a/wiki/ADR-08---Base-de-datos)
 
-* [ARD 10 - Tests Back-End](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Tests-Back-End)
+* [ADR 10 - Tests Back-End](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Tests-Back-End)

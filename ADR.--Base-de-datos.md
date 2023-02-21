@@ -3,7 +3,7 @@ Selección de la base de datos para nuestra aplicación
 
 ## Estado
 
-```Aceptado```
+```Rechazado```
 
 ## Contexto
 

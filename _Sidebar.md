@@ -12,7 +12,7 @@
 * [Acta 07 - Discusión de la base de datos y del IDE · 19_02_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-7:-Discusi%C3%B3n-de-la-base-de-datos,-Tests-y-del-IDE)
 
 ## Decisiones Arquitectónicas (ADR)
-
+* [ADR 00 - Lenguaje](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Lenguaje)
 * [ADR 01 - Framework para Front-End](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-React-JS)
 * [ADR 02 - Framework para Back-End](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-NodeJS-%5BBack-End%5D)
 * [ADR 03 - Arquitectura Cliente ](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Estructura-Cliente-%5BFront-End%5D)

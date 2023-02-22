@@ -8,8 +8,10 @@ Cambio de base de datos de la aplicación
 ## Contexto
 
 Se ha propuesto cambiar la base de datos utilizada a MongoDB
+
 -Ventajas de MongoDB: Tiene una gran documentación, es un buen complemente para TypeScript, es una herramienta de coste bajo 
 y es fácil desplegarla.
+
 -Desventajas de MongoDB: Es una tecnología joven, no tiene Joins en las consultas
 
 ## Decisión

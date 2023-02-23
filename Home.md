@@ -12,7 +12,7 @@ La documentación técnica del proyecto lomap_es5a se ubica en la página [Docum
 
 * [Francisco Coya Abajo](https://github.com/franciscocoya)
 * [Miguel González Navarro](https://github.com/UO282337)
-* [Ricardo Marques Garay](https://github.com/RichardPix12)
+* [Ricardo Marqués Garay](https://github.com/RichardPix12)
 * [Marcos Valín Fernández](https://github.com/UO277414)
 * [Oscar Abad López](https://github.com/Oscarlaviana1)
 

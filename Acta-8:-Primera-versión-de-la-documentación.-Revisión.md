@@ -20,6 +20,8 @@
 
 ## Decisiones tomadas
 
+- Debemos de empezar a desarrollar la aplicación
+
 ## Tareas realizadas
 
 - Creación de una Release con la primera entrega de la documentación

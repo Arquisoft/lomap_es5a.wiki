@@ -26,7 +26,7 @@
 * [ADR 09 - IDE](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.---IDE)
 * [ADR 10 - Tests Back-End](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Tests-Back-End)
 * [ADR 11 - Tests Front-End](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Test-Front-End)
-* [ADR 12 - Cambio base de datos a MondoDB](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Cambio-a-base-de-datos-MongoDB)
+* [ADR 12 - Cambio base de datos a MongoDB](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Cambio-a-base-de-datos-MongoDB)
 * [ADR 13 - AC · Usabilidad](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Usabilidad-de-la-aplicaci%C3%B3n)
 * [ADR 14 - AC · Privacidad](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Privacidad-en-la-aplicaci%C3%B3n)
 * [ADR 15 - AC · Seguridad](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Seguridad-en-la-aplicaci%C3%B3n)

@@ -8,7 +8,7 @@ Definición del objetivo de calidad 'Usabilidad'.
 Ofrecer un grado de usabilidad aceptable en la aplicación, coherente a las especificaciones del enunciado y del espacio temporal donde se enmarca el proyecto. En un caso real, sería necesario analizar toda la documentación relativa a este ámbito, establecida por la w3c en el [siguiente documento](https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/)
 
 Un documento de la w3c más "asequible" para el proyecto puede ser [el siguiente](https://www.w3.org/2002/09/usabilityws.html)
-Hay un artículo, relacionado con heurísticos de usabilidad en Google Maps, que puede estar interesante [Ver documento](https://www.jiyeonstoppable.com/google-maps-10-heuristics)
+Hay un artículo, relacionado con heurísticos de usabilidad en Google Maps, que puede estar interesante ([Ver documento](https://www.jiyeonstoppable.com/google-maps-10-heuristics))
 
 ## Decisión
 Los siguientes puntos a tener en cuenta para mejorar la usabilidad web de la aplicación son los siguientes:

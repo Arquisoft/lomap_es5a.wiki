@@ -30,3 +30,4 @@
 * [ADR 13 - AC · Usabilidad](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Usabilidad-de-la-aplicaci%C3%B3n)
 * [ADR 14 - AC · Privacidad](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Privacidad-en-la-aplicaci%C3%B3n)
 * [ADR 15 - AC · Seguridad](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Seguridad-en-la-aplicaci%C3%B3n)
+* [ADR 16 - Arquitectura Servidor v2](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Estructura-Cliente-v2-%5BFront-End%5D)

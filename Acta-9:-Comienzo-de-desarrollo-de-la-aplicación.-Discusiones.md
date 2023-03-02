@@ -14,8 +14,14 @@
 
 ## Reparto de trabajo para la siguiente sesión (issues)
 
+- Realizar las funcionalidades correspondientes a cada 'rol' (dependiendo de Back-end o Front-end)
+
 ## Revisión de trabajos anteriores
 
 ## Decisiones tomadas
 
+- Almacenaremos la información del usuario en los PODS, y el resto en una base de datos en local (MongoDB)
+
 ## Tareas realizadas
+
+- Creación de la cuenta de Inrupt PodBrowser

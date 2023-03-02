@@ -25,3 +25,6 @@
 ## Tareas realizadas
 
 - Creación de la cuenta de Inrupt PodBrowser
+- Configuración de React. Estilos SCSS, React Router-
+- Componentes + vista de Home.
+- Prueba de conexión con Inrupt para obtener información del POD del usuario en sesión.

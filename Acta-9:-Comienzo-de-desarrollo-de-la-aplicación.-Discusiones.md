@@ -1,1 +1,21 @@
-..
+# Reunión 8
+
+## Fecha de reunión
+
+2 de marzo de 2023
+
+## Participantes
+
+- Miguel González Navarro (UO282337)
+- Francisco Coya Abajo (UO257239)
+- Oscar Abad López (UO258238)
+- Marcos Valín Fernández (UO277414)
+- Ricardo Marqués Garay (UO270160)
+
+## Reparto de trabajo para la siguiente sesión (issues)
+
+## Revisión de trabajos anteriores
+
+## Decisiones tomadas
+
+## Tareas realizadas

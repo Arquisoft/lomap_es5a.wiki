@@ -11,16 +11,10 @@
 - Marcos Valín Fernández (UO277414)
 - Ricardo Marqués Garay (UO270160)
 
-## Reparto de trabajo para la siguiente sesión (issues)
-
-
-
-## Revisión de trabajos anteriores
 
 ## Decisiones tomadas
-
-
+- Decidimos hacer la primera versión de unir Back y Front
 
 ## Tareas realizadas
-
-- Unión de backend y frontend
+- Hubo problemas en la integracion de los puntos guardados por el Backend en el mapa, que fue lo que mas tiempo nos llevo.
+- Hablamos sobre que metodos necesita el Front de la API, y que tipos de datos se van a pasar

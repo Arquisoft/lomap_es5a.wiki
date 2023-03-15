@@ -5,7 +5,9 @@ Definición del objetivo de calidad 'Seguridad'.
 ```Propuesto```
 
 ## Contexto
+La seguridad de la aplicación es un atributo de calidad esencial.
 
 ## Decisión
+
 
 ## Consecuencias

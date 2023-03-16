@@ -14,7 +14,5 @@ La documentación técnica del proyecto lomap_es5a se ubica en la página [Docum
 * [Miguel González Navarro](https://github.com/UO282337)
 * [Ricardo Marqués Garay](https://github.com/RichardPix12)
 * [Marcos Valín Fernández](https://github.com/UO277414)
-* [Oscar Abad López](https://github.com/Oscarlaviana1)
-
 
 Para más información, consultar [el siguiente enlace](https://arquisoft.github.io/course2223/labEnunciadoPractica.html)

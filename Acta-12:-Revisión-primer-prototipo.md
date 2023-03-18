@@ -1,8 +1,8 @@
-# Reunión 10
+# Reunión 12
 
 ## Fecha de reunión
 
-9 de marzo de 2023
+16 de marzo de 2023
 
 ## Participantes
 
@@ -13,8 +13,8 @@
 
 ## Reparto de trabajo para la siguiente sesión (issues)
 
-- Francisco y Ricardo continúan trabajando en el Front-end, partiendo de los prototipos realizados que se subirán en el anexo de la documentación
-- Miguel y Marcos siguen implementando el Back-end, en las rutas de servicio de la api, y comienzo a trabajar con los pods
+- Francisco y Ricardo continúan trabajando en el Front-end, que de momento va muy bien encaminado
+- Miguel y Marcos deben de adaptar la API con el uso de PODs de SOLID, e implementar aquellas rutas de servicio que falten por hacer
 
 ## Revisión de trabajos anteriores
 
@@ -22,7 +22,7 @@
 
 ## Decisiones tomadas
 
-- Cambiar los errores y continuar.
+- Cambiar los errores y continuar
 
 ## Tareas realizadas
 

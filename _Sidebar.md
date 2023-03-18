@@ -6,6 +6,7 @@
 * [Acta 08 - Primera entrega de la documentación · 23_02_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-8:-Primera-versi%C3%B3n-de-la-documentaci%C3%B3n.-Revisi%C3%B3n)
 * [Acta 09 - Comienzo de desarrollo de la aplicación · 02_03_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-9:-Comienzo-de-desarrollo-de-la-aplicaci%C3%B3n.-Discusiones)
 * [Acta 10 - Distribución y despliegue · 09_03_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-10:-Distribuci%C3%B3n-&-Despliegue)
+* [Acta 12 - Revisión del primer prototipo · 16_03_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-12:-Revisi%C3%B3n-primer-prototipo)
 
 ## Reuniones extraordinarias
 

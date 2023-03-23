@@ -19,4 +19,9 @@
 
 ## Decisiones tomadas
 
+- Utilizaremos el formato jsonld
+
 ## Tareas realizadas
+
+- Modificación del fichero yml
+- Pruebas con los PODs y definición del formato de jsonln de acuerdo a la interoperabilidad

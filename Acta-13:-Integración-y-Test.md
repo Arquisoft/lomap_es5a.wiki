@@ -19,7 +19,7 @@
 
 ## Decisiones tomadas
 
-- Utilizaremos el formato jsonld
+- Utilizaremos el formato jsonld para almacenar información de manera descentralizada
 
 ## Tareas realizadas
 

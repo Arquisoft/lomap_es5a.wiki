@@ -10,6 +10,7 @@
 - Francisco Coya Abajo (UO257239)
 - Ricardo Marqués Garay (UO270160)
 - Marcos Valín Fernández (UO277414)
+- Sergio Buenaga Gutiérrez (UO271572)
 
 ## Reparto de trabajo para la siguiente sesión (issues)
 

@@ -2,7 +2,7 @@
 Definición del objetivo de calidad 'Usabilidad'.
 
 ## Estado
-```Propuesto```
+```Aceptado```
 
 ## Contexto
 Ofrecer un grado de usabilidad aceptable en la aplicación, coherente a las especificaciones del enunciado y del espacio temporal donde se enmarca el proyecto. En un caso real, sería necesario analizar toda la documentación relativa a este ámbito, establecida por la w3c en el [siguiente documento](https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/)

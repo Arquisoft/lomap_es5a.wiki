@@ -26,6 +26,8 @@
 
 ## Decisiones tomadas
 
+- Hemos decidido seguir nuestro método propuesto en lugar de la interoperabilidad propuesta (para nosotros errónea)
+
 ## Tareas realizadas
 
 - Queda pendiente confirmar el formato del JSON de los puntos y amigos (y los permisos a dar)

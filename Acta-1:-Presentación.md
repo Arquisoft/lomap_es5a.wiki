@@ -16,8 +16,6 @@
 - Adquirir conocimientos sobre TypeScript, SOLID y otras tecnologías utilizadas en repositorio como Docker
 - Informarnos acerca de los tipos de bases de datos existentes de acuerdo a los requisitos funcionales
 
-## Revisión de trabajos anteriores
-
 ## Decisiones tomadas
 
 - Vamos a utilizar TypeScript, SOLID y React

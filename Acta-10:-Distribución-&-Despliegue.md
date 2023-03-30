@@ -16,8 +16,6 @@
 - Francisco y Ricardo continúan trabajando en el Front-end, partiendo de los prototipos realizados que se subirán en el anexo de la documentación
 - Miguel y Marcos siguen implementando el Back-end, en las rutas de servicio de la api
 
-## Revisión de trabajos anteriores
-
 ## Decisiones tomadas
 
 - Uso de PODS en el login, y de base de datos en la parte de Back-end

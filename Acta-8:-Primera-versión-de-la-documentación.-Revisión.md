@@ -16,8 +16,6 @@
 
 - Cada integrante solucionará los errores de los apartados de la documentación previamente asignados
 
-## Revisión de trabajos anteriores
-
 ## Decisiones tomadas
 
 - Debemos de empezar a desarrollar la aplicación

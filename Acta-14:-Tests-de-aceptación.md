@@ -29,3 +29,4 @@
 ## Tareas realizadas
 
 - Queda pendiente confirmar el formato del JSON de los puntos y amigos (y los permisos a dar)
+- Investigar sobre ACL (permisos)

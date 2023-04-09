@@ -21,4 +21,4 @@ Por otra parte, se cambia la base de datos. Pasamos de utilizar PostGree a Mongo
 
 ## Consecuencias
 
-A pesar de que habíamos decidido utilizar PosstGree por su integración con Azure; al final hemos decidido que MongoDB, debido a su integración dentro del stack MERN, su capacidad de almacenamiento y su facilidad para el despliegue de la base de datos, supone una mejor opción.
+A pesar de que habíamos decidido utilizar PostGre por su integración con Azure; al final hemos decidido que MongoDB, debido a su integración dentro del stack MERN, su capacidad de almacenamiento y su facilidad para el despliegue de la base de datos, supone una mejor opción.

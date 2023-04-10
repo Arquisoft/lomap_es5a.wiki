@@ -38,3 +38,4 @@
 * [ADR 15 - AC · Seguridad](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Seguridad-en-la-aplicaci%C3%B3n)
 * [ADR 16 - Arquitectura Cliente v2](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Estructura-Cliente-v2-%5BFront-End%5D)
 * [ADR 17 - Gestión Estados React](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Gesti%C3%B3n-de-estados-(Front-End)) 
+* [ADR 16 - Arquitectura Cliente v3](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Estructura-Cliente-v3-%5BFront-End%5D)

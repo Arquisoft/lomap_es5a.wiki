@@ -2,7 +2,7 @@
 Selección de la librería para la gestión de estados en el lado cliente.
 
 ## Estado
-```Propuesto```
+```Aceptado```
 
 ## Contexto
 ReactJS ofrece gestión de estados, hooks (también personalizados) pero complica excesivamente el código el tratamiento de estados entre componentes, teniendo que utilizar contextos, portales o proveedores para ello. Es así que se decide tomar la decisión de optar por una librería externa.

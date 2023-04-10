@@ -2,7 +2,7 @@
 Arquitectura a implementar en el lado del cliente.
 
 ## Estado
-```Aceptado```
+```Rechazado```
 
 ## Contexto
 

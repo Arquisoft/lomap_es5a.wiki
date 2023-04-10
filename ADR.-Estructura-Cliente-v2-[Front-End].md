@@ -2,7 +2,7 @@
 Cambios propuestos en la arquitectura a implementar en el lado del cliente.
 
 ## Estado
-```Aceptado```
+```Rechazado```
 
 ## Contexto
 Es necesario integrar una librería para la gestión de los estados de la aplicación en el lado cliente. Además, en base a varias recomendaciones y proyectos públicos, es posible modificar ligeramente la estructura de directorios de webapp, para una mayor modularidad y separación de responsabilidades.

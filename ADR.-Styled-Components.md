@@ -2,7 +2,7 @@
 Diseño y creación de componentes para el lado cliente de la aplicación, que se puedan integrar con el framework ReactJS.
 
 ## Estado
-```Propuesto```
+```Aceptado```
 
 ## Contexto
 La interfaz de usuario (UI) está modularizada en componentes (reutilizables), funcionalidad que ya permite ReactJS. Al analizar los aspectos relativos al diseño de la interfaz, se proponen diferentes alternativas. El objetivo es crear componentes 100% usables y accesibles, respetando el contraste de colores, así como colores críticos para determinadas enfermedades de la vista (En inglés, color blinding accesibility). El contraste mínimo que se espera de todos los colores que conforman la paleta a utilizar en la aplicación es de WCAG 2.0 level AA. Además, los componentes han de tener un estilo moderno y minimalista.

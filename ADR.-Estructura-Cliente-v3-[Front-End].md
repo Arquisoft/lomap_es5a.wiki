@@ -1,5 +1,5 @@
 ## Título
-Cambios propuestos en la arquitectura a implementar en el lado del cliente.
+Cambios propuestos en la arquitectura a implementar en el lado del cliente [V3].
 
 ## Estado
 ```Propuesto```

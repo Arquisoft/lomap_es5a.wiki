@@ -14,6 +14,9 @@
 
 ## Reparto de trabajo para la siguiente sesión (issues)
 
+- Marcos: Cambiar el punto 5 de la documentación (quitar nombre de los proveedores poniendo PODs de SOLID), y en el nivel 2 quitar componente lomap para dejar solo restapi y webapp (dentro de este, añadir componentes que faltan, relacionarlos y traducirlos a inglés)
+- Solucionar el problema de los test para solucionar la cobertura de código que no se actualiza
+
 ## Revisión de trabajos anteriores
 
 ## Decisiones tomadas

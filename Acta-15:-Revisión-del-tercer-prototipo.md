@@ -2,7 +2,7 @@
 
 ## Fecha de reunión
 
-30 de marzo de 2023
+13 de abril de 2023
 
 ## Participantes
 

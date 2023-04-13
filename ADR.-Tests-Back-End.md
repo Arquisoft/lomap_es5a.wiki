@@ -12,7 +12,7 @@ Además no debemos olvidar que BDD emerge de TDD ( test-driven development). Por
 - Ejemplo de definición de caso de uso:
 ![image](https://user-images.githubusercontent.com/113930788/231721205-f99d39d2-8555-4d5d-9659-beedebd4a218.png)
 
-- Código:
+- Ejemplo de código:
 ![image](https://user-images.githubusercontent.com/113930788/231721372-7b35c550-cc76-4969-97eb-a7f33c27cc51.png)
 
 ## Decisión

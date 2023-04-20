@@ -6,7 +6,6 @@
 
 ## Participantes
 
-- Miguel González Navarro (UO282337)
 - Francisco Coya Abajo (UO257239)
 - Ricardo Marqués Garay (UO270160)
 - Marcos Valín Fernández (UO277414)

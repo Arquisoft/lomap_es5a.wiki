@@ -10,6 +10,7 @@
 * [Acta 13 - Integración y Test · 23_03_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-13:-Integraci%C3%B3n-y-Test)
 * [Acta 14 - Tests unitarios · 30_03_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-14:-Tests-de-aceptaci%C3%B3n)
 * [Acta 15 - Revisión del tercer prototipo · 13_04_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-15:-Revisi%C3%B3n-del-tercer-prototipo)
+* [Acta 16 - Tests de carga · 20_04_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-16.-Tests-de-carga)
 
 ## Reuniones extraordinarias
 

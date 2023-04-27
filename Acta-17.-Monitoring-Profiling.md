@@ -14,11 +14,15 @@
 
 ## Reparto de trabajo para la siguiente sesión (issues)
 
-- Reparto de tareas
+- Miguel:
+- Marcos:
+- Ricardo:
+- Sergio:
+- Francisco: Despliegue de la aplicación
 
 ## Revisión de trabajos anteriores
 
-- Solucionar problemas en los tests.
+- Solucionados problemas en los tests
 
 ## Decisiones tomadas
 
@@ -28,3 +32,4 @@
 
 - Hemos arreglado un test que fallaba por culpa de la sesión (SingleDetail)
 - La funcionalidad que restaba (amigos, grupos de amigos...) ya está operativa
+- Arreglado el filtro de los amigos

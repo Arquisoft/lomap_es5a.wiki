@@ -14,11 +14,11 @@
 
 ## Reparto de trabajo para la siguiente sesión (issues)
 
-- Miguel:
-- Marcos:
-- Ricardo:
-- Sergio:
-- Francisco: Despliegue de la aplicación
+- Miguel: Teste2e reviews
+- Marcos: Tests de jest restantes y teste2e savedPoints
+- Ricardo: Teste2e añadir/eliminar punto
+- Sergio: Teste2e amigos
+- Francisco: Despliegue de la aplicación, mirar el filtro del mapa y teste2e login
 
 ## Revisión de trabajos anteriores
 

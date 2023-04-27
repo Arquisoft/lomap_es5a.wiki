@@ -15,7 +15,7 @@ Además no debemos olvidar que BDD emerge de TDD ( test-driven development). Por
 - Ejemplo de código:
 ![image](https://user-images.githubusercontent.com/113930788/231721372-7b35c550-cc76-4969-97eb-a7f33c27cc51.png)
 
-Para las pruebas e2e, utilizaremos [puppeteer](https://pptr.dev/), que es una herramienta de automatización de pruebas para navegadores web desarrollada por Google. Se utiliza para controlar el navegador Chrome o Chromium a través de una API para realizar acciones automatizadas como interactuar con páginas web, hacer clic en elementos, completar formularios, tomar capturas de pantalla, generar PDFs, entre otras tareas.
+Para las pruebas e2e, utilizaremos [Puppeteer](https://pptr.dev/), que es una herramienta de automatización de pruebas para navegadores web desarrollada por Google. Se utiliza para controlar el navegador Chrome o Chromium a través de una API para realizar acciones automatizadas como interactuar con páginas web, hacer clic en elementos, completar formularios, tomar capturas de pantalla, generar PDFs, entre otras tareas.
 
 ## Decisión
 

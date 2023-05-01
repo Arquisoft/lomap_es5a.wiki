@@ -2,7 +2,7 @@
 Estrategia y diseño de la aplicación para desplegar la aplicación en la nube. 
 
 ## Estado
-```Aceptado```
+```Rechazado```
 
 ## Contexto
 Tenemos que desplegar nuestra aplicación en la nube con el objetivo de que los usuarios puedan acceder de forma remota.

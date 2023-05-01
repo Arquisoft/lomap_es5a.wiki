@@ -44,3 +44,4 @@
 * [ADR 18 - Arquitectura Cliente v3](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Estructura-Cliente-v3-%5BFront-End%5D)
 * [ADR 19 - Base de datos para imagenes](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.--Base-de-datos-para-imagenes)
 * [ADR 20 - Despliegue de la aplicación](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Despliegue-Aplicaci%C3%B3n-v2-%5BCI-CD%5D)
+* [ADR 21 - Gestión de los amigos](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Gesti%C3%B3n-de-los-amigos-%5BPOD%5D)

@@ -2,7 +2,7 @@
 Estrategia y diseño de la aplicación para desplegar la aplicación en la nube. Modificación del diseño original.
 
 ## Estado
-```ACEPTADO```
+```Aceptado```
 
 ## Contexto
 Desde el [ADR original](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Despliegue-Aplicaci%C3%B3n-%5BCI-CD%5D), se ha eliminado la parte de REST API de la aplicación, ya que la comunicación con los PODS se realizada desde el lado del cliente. Es necesario buscar un servicio de despliegue que se adapte a las necesidades actuales:

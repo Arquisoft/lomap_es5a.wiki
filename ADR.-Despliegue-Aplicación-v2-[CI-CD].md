@@ -5,7 +5,7 @@ Estrategia y diseño de la aplicación para desplegar la aplicación en la nube.
 ```ACEPTADO```
 
 ## Contexto
-Desde el ADR <<>>, se ha eliminado la parte de REST API de la aplicación, ya que la comunicación con los PODS se realizada desde el lado del cliente. Es necesario buscar un servicio de despliegue que se adapte a las necesidades actuales:
+Desde el [ADR original](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Despliegue-Aplicaci%C3%B3n-%5BCI-CD%5D), se ha eliminado la parte de REST API de la aplicación, ya que la comunicación con los PODS se realizada desde el lado del cliente. Es necesario buscar un servicio de despliegue que se adapte a las necesidades actuales:
 
 - Que permita desplegar una aplicación en React.
 - Admita integración continua (CI/CD) para poder integrarlo con la versión actual del proyecto.

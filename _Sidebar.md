@@ -33,7 +33,7 @@
 * [ADR 07 - Styled Components](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Styled-Components)
 * [ADR 08 - Base de Datos (RECHAZADO)](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.--Base-de-datos)
 * [ADR 09 - IDE](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.---IDE)
-* [ADR 10 - Tests e2e](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Tests-Back-End)
+* [ADR 10 - Tests e2e](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Tests-e2e)
 * [ADR 11 - Tests unitarios](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Test-Unitarios)
 * [ADR 12 - Cambio base de datos a MongoDB](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Cambio-a-base-de-datos-MongoDB)
 * [ADR 13 - AC · Usabilidad](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Usabilidad-de-la-aplicaci%C3%B3n)

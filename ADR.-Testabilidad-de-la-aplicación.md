@@ -5,25 +5,21 @@ Definición del objetivo de calidad 'Testabilidad'.
 ```Aceptado```
 
 ## Contexto
-Ofrecer un grado de usabilidad aceptable en la aplicación, coherente a las especificaciones del enunciado y del espacio temporal donde se enmarca el proyecto. En un caso real, sería necesario analizar toda la documentación relativa a este ámbito, establecida por la w3c en el [siguiente documento](https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/)
+Una aplicación o sistema que es fácil de probar puede ahorrar tiempo y recursos valiosos, ya que los desarrolladores pueden encontrar y solucionar errores antes de que se conviertan en problemas más graves. Además, un sistema fácilmente testable puede ser actualizado y modificado con mayor facilidad, ya que las pruebas pueden ayudar a identificar posibles problemas con las nuevas funcionalidades antes de su implementación.
 
-Un documento de la w3c más "asequible" para el proyecto puede ser [el siguiente](https://www.w3.org/2002/09/usabilityws.html)
-Hay un artículo, relacionado con heurísticos de usabilidad en Google Maps, que puede estar interesante ([Ver documento](https://www.jiyeonstoppable.com/google-maps-10-heuristics))
+Por lo tanto, la testabilidad es un atributo importante de calidad para cualquier sistema o software y debe considerarse durante todo el proceso de desarrollo para asegurar que el software sea fácil de probar y mantener.
 
 ## Decisión
-Los siguientes puntos a tener en cuenta para mejorar la usabilidad web de la aplicación son los siguientes:
+Hemos implementado los siguientes tipos de tests en la aplicación:
 
-- [ ] Estético y minimalista. Los componentes de la interfaz no contienen información irrelevante o redundante.
-- [ ] Reducir el tiempo de carga de las páginas. Más relativo a rendimiento, pero afecta directamente a la experiencia de usuario.
-- [ ] Proporcionar ayuda/asistencia al usuario. Solamente para aquellas tareas que sean más críticas.
-- [ ] Proporcionar retroalimentación. Mostrando mensajes al término de tareas, siendo estos mensajes breves y concisos. Además, es importante reflejar en la interfaz el proceso de carga de una determinada acción (Por ejemplo, subir una imagen), para hacer saber al usuario que no puede continuar mientras la acción en curso no finalice.
-- [ ] Proporcionar una página de FAQ. Con el contenido necesario para que el usuario sepa cómo realizar las acciones (Por ejemplo, cómo subir un mapa), en lenguaje de alto nivel, sin entrar en detalles técnicos.
-- [ ] Prevención y gestión de errores. 
-- [ ] Ofrecer una buena navegabilidad entre componentes y/o páginas. Es decir, que el usuario no tenga que hacer demasiados clicks para acceder al recurso que solicita o realizar la acción que requiera.
-- [ ] Evitar la "sobrecarga" cognitiva del usuario. No mostrando grupos de +-7 elementos, agrupando componentes por funcionalidad o acción a realizar. Relacionado con el primer punto.
-- [ ] Diseño responsive. Adaptable, además de navegadores, a móviles y tablets. 
+- [ ] Tests unitarios (para los componentes)
+Esta técnica es importante porque ayuda a detectar problemas temprano en el ciclo de vida del desarrollo, lo que reduce el tiempo y los costos de corrección de errores. Además, las pruebas de componentes en Jest unitarios permiten a los desarrolladores mejorar la calidad y la confiabilidad del software, lo que a su vez aumenta la satisfacción del usuario.
 
+- [ ] Tests e2e (funcionalidad de la aplicación)
+El test E2E es importante porque garantiza que todas las partes de la aplicación o sistema funcionen correctamente y ofrezcan la experiencia del usuario prevista. Además, esta técnica puede ayudar a identificar problemas en componentes individuales del sistema que pueden afectar el rendimiento general, lo que permite a los desarrolladores corregirlos antes de que se conviertan en problemas más graves.
 
+- [ ] Tests de carga (evaluar el comportamiento de una aplicación cuando se somete a una carga de trabajo significativa)
+El test de carga es especialmente importante para las aplicaciones críticas, como las aplicaciones de comercio electrónico y banca en línea, donde un tiempo de respuesta lento o un fallo del sistema pueden tener un impacto significativo en la experiencia del usuario y la reputación de la empresa. Por lo tanto, es importante realizar pruebas de carga para garantizar que la aplicación o sistema pueda manejar una carga de trabajo realista y mantener un rendimiento óptimo.
 
 ## Consecuencias
-La implementación de los puntos de acción establecidos en el punto anterior requieren estar atentos a la hora de implementar, ya que puede suponer un coste adición de tiempo el olvidarse de determinadas acciones. Como bien se define en la decisión, se cumplirán unos mínimos de usabilidad, pero por cuestiones temporales pueden no llegarse a implementar todas las medidas.
+La implementación de los test de Jest supuso una carga de trabajo muy grande en el desarrollo del trabajo debido a la gran cantidad de componentes que teníamos, donde teníamos que testear cada una de las líneas (llegando incluso a tener problemas a la hora de mockear ciertas funciones). Sin embargo, tener una alta testabilidad en un proyecto de software puede mejorar significativamente la calidad, la eficiencia y la fiabilidad del software, lo que a su vez puede ahorrar tiempo y dinero a largo plazo y mejorar la satisfacción del usuario.

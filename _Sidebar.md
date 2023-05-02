@@ -47,4 +47,4 @@
 * [ADR 21 - Gestión de los amigos](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Gesti%C3%B3n-de-los-amigos-%5BPOD%5D)
 * [ADR 22 - Gestión de los puntos compartidos](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Gesti%C3%B3n-de-los-puntos-compartidos-%5BPOD%5D)
 * [ADR 23 - AC · Testabilidad](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Testabilidad-de-la-aplicaci%C3%B3n)
-* [ADR 24 - AC · Testeo de carga](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Testabilidad-de-carga)
+* [ADR 24 - Testeo de carga](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Testabilidad-de-carga)

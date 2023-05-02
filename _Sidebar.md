@@ -12,6 +12,7 @@
 * [Acta 15 - Revisión del tercer prototipo · 13_04_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-15:-Revisi%C3%B3n-del-tercer-prototipo)
 * [Acta 16 - Tests de carga · 20_04_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-16.-Tests-de-carga)
 * [Acta 17 - Monitoring-Profiling · 27_04_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-17.-Monitoring-Profiling)
+* [Acta 18 - Reunión final · 02_05_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-18:-Reuni%C3%B3n-final)
 
 ## Reuniones extraordinarias
 

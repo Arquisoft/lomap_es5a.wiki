@@ -14,4 +14,8 @@
 
 ## Decisiones tomadas
 
+- Bug con sonar
+
 ## Tareas realizadas
+
+- Presentación y guión del proyecto

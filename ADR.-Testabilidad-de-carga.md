@@ -8,7 +8,7 @@ Definición del objetivo de calidad 'Testabilidad con multiples usuarios simulta
 La testeabilidad a la hora de observar cual es el rendimiento y la respuesta a cerca de la cantidad de usuarios conectados simultáneamente realizando peticiones nos dará una visión a cerca de que se debería mejorar en la aplicación para reducir tiempos de espera 
 
 ## Decisión
-Hemos implementado los siguientes tipos de tests en la aplicación:
+Hemos implementado los siguientes tipos de tests de carga en la aplicación:
 
 - [ ] Tests a cerca del logueo y deslogueo de usuarios.
 - [ ] Tests a cerca de la creación de puntos.

@@ -9,7 +9,7 @@ Para cumplir uno de los requisitos obligatorios, surge la necesidad de implement
 
 ## Decisión
 
-Teniendo como objetivo satisfacer este requisito, hemos decidido generar a la hora de compartir un punto una carpeta "savedPoints" dentro de la carpeta "private" del pod del usuario. De esta forma, cuando el usuario guarde un punto de un amigo, se generará un fichero "savedPoints.json", donde el usuario dispondrá de una lista de puntos a los que les ha dado like (este fichero puede contener puntos de más de un amigo, no tiene por qué darle like solo a ciertos puntos de un amigo puede hacerlo con varios).
+Teniendo como objetivo satisfacer este requisito, hemos decidido generar a la hora de compartir un punto una carpeta "savedPoints" dentro de la carpeta "private" del pod del usuario. De esta forma, cuando el usuario guarde un punto de un amigo, se generará un fichero "savedPoints.json", donde el usuario dispondrá de una lista de puntos a los que les ha dado like (este fichero puede contener puntos de más de un amigo, no tiene por qué darle like solo a ciertos puntos de un amigo puede hacerlo con varios). Otro aspecto a tener en cuenta, es que si decidimos eliminar el punto de guardados, obviamente se borrará de nuestra carpeta pero en la del usuario "creador" seguirá existiendo, manteniendo la privacidad de cada uno.
 
 ## Consecuencias
 

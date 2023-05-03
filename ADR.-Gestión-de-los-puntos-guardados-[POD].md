@@ -5,7 +5,7 @@ Gestión de los puntos guardados del usuario en sesión de la aplicación.
 ```Aceptado```
 
 ## Contexto
-Para cumplir uno de los requisitos obligatorios, surge la necesidad de implementar funcionalidad que permita a los usuarios de la aplicación guardar (similar a dar "like" a un mensaje/foto en una red social) puntos de los amigos (que han sido previamente compartidos por el usuario). Además, tenemos que cumplir con la exclusividad, es decir, un punto que ha guardado un amigo solo podrá ser visible por él mismo, es decir, otros usuarios no pueden ver si un usuario le ha dado me gusta o no (Cuando me refiero a "me gusta" se trata de guardar ese punto). Otro aspecto a tener en cuenta
+Para cumplir uno de los requisitos obligatorios, surge la necesidad de implementar funcionalidad que permita a los usuarios de la aplicación guardar (similar a dar "like" a un mensaje/foto en una red social) puntos de los amigos (que han sido previamente compartidos por el usuario). Además, tenemos que cumplir con la exclusividad, es decir, un punto que ha guardado un amigo solo podrá ser visible por él mismo, es decir, otros usuarios no pueden ver si un usuario le ha dado me gusta o no (Cuando me refiero a "me gusta" se trata de guardar ese punto).
 
 ## Decisión
 

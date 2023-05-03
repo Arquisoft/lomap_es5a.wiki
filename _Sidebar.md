@@ -24,6 +24,7 @@
 
 
 ## Decisiones Arquitectónicas (ADR)
+
 * [ADR 00 - Lenguaje](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Lenguaje)
 * [ADR 01 - Framework para Front-End](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-React-JS)
 * [ADR 02 - Framework para Back-End](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-NodeJS-%5BBack-End%5D)
@@ -49,3 +50,4 @@
 * [ADR 22 - Gestión de los puntos compartidos](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Gesti%C3%B3n-de-los-puntos-compartidos-%5BPOD%5D)
 * [ADR 23 - AC · Testabilidad](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Testabilidad-de-la-aplicaci%C3%B3n)
 * [ADR 24 - Testeo de carga](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Testabilidad-de-carga)
+* [ADR 25 - Gestión de los puntos guardados](https://github.com/Arquisoft/lomap_es5a/wiki/ADR.-Gesti%C3%B3n-de-los-puntos-guardados-%5BPOD%5D)

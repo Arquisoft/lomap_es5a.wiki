@@ -7,6 +7,9 @@ Bienvenido/a al repositorio de lomap_es5a. Esta Wiki contiene todas las actas de
 
 La documentación técnica del proyecto lomap_es5a se ubica en la página [Documentación lomap_es5a](https://arquisoft.github.io/lomap_es5a/)
 
+## Prototipos Figma
+[Ver prototipos realizados en Figma](https://www.figma.com/file/KpjXHi9XjQBFQD6gP7CJ1I/LOMAP_ES5A?type=design&node-id=0%3A1&t=Gwuc8sPnXHvcOxjc-1)
+
 
 ## 👨‍💻 **Equipo de desarrollo**
 

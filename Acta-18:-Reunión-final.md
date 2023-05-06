@@ -12,10 +12,7 @@
 - Ricardo Marqués Garay (UO270160)
 - Sergio Buenaga Gutiérrez (UO271572)
 
-## Decisiones tomadas
-
-- Bug con sonar
-
 ## Tareas realizadas
 
+- Solucionar bug con sonar
 - Presentación y guión del proyecto

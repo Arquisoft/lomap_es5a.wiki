@@ -12,7 +12,6 @@
 * [Acta 15 - Revisión del tercer prototipo · 13_04_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-15:-Revisi%C3%B3n-del-tercer-prototipo)
 * [Acta 16 - Tests de carga · 20_04_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-16.-Tests-de-carga)
 * [Acta 17 - Monitoring-Profiling · 27_04_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-17.-Monitoring-Profiling)
-* [Acta 18 - Reunión final · 02_05_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-18:-Reuni%C3%B3n-final)
 
 ## Reuniones extraordinarias
 
@@ -21,7 +20,7 @@
 * [Acta 06 - Decisiones de arquitectura (Cliente, servidor y despliegue) · 17_02_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-6:-Decisiones-de-arquitectura-(cliente,-servidor,-integraci%C3%B3n-de-mapas-y-despliegue))
 * [Acta 07 - Discusión de la base de datos y del IDE · 19_02_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-7:-Discusi%C3%B3n-de-la-base-de-datos,-Tests-y-del-IDE)
 * [Acta 11 - Unión Backend y Frontend · 13_03_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-11:-Uni%C3%B3n-BackEnd-y-Front-end)
-
+* [Acta 18 - Reunión final · 02_05_2023](https://github.com/Arquisoft/lomap_es5a/wiki/Acta-18:-Reuni%C3%B3n-final)
 
 ## Decisiones Arquitectónicas (ADR)
 
